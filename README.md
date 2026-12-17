@@ -23,7 +23,7 @@ The prompts work with any WhatsApp MCP server that exposes tools to list chats, 
 ## Setup in 2 minutes
 
 1. Create a free account at [wapliss.com](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=whatsapp-ai-prompts) and link WhatsApp with the QR code (**WhatsApp → Settings → Linked devices → Link a device**).
-2. Add the MCP server `https://wapliss.com/mcp/v1` to your assistant and approve access. Step-by-step per assistant: [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss#connect-your-assistant).
+2. Add the MCP server `https://wapliss.com/mcp/v1` to your assistant and approve access. Step-by-step per assistant: [wapliss/wapliss](https://github.com/wapliss/wapliss#connect-your-assistant).
 3. Copy any prompt below. Replace the names in *italics* with yours.
 
 ---
@@ -137,9 +137,9 @@ Have a prompt that saves you time? Open a pull request adding it to the right se
 
 ## Related
 
-- [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): hosted WhatsApp MCP server, setup for every assistant
-- [proteuscrypto/wapliss-api-examples](https://github.com/proteuscrypto/wapliss-api-examples): REST API and webhooks for automations
-- [proteuscrypto/whatsapp-mcp-guide](https://github.com/proteuscrypto/whatsapp-mcp-guide): how to connect WhatsApp to AI assistants with MCP
+- [wapliss/wapliss](https://github.com/wapliss/wapliss): hosted WhatsApp MCP server, setup for every assistant
+- [wapliss/wapliss-api-examples](https://github.com/wapliss/wapliss-api-examples): REST API and webhooks for automations
+- [wapliss/whatsapp-mcp-guide](https://github.com/wapliss/whatsapp-mcp-guide): how to connect WhatsApp to AI assistants with MCP
 
 ---
 
