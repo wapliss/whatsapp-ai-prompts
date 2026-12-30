@@ -52,7 +52,7 @@ The prompts work with any WhatsApp MCP server that exposes tools to list chats, 
 
 ## 3. Voice notes, photos and documents
 
-Wapliss transcribes incoming voice notes and describes photos automatically, so the assistant can "listen" and "see" them. On Pro, documents arrive with their text page by page.
+Wapliss transcribes incoming voice notes and describes photos automatically, so the assistant can "listen" and "see" them. Documents arrive with their text page by page (10 full files per week on the free plan, included on Pro).
 
 | # | Prompt | Tools it uses |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ Wapliss transcribes incoming voice notes and describes photos automatically, so 
 | --- | --- | --- |
 | 18 | "Read my chat with *Laura* and draft a friendly reply. Show it to me first; don't send it yet." | `get_chat_history` |
 | 19 | "Draft short replies for everyone waiting for an answer today. I'll approve them one by one." | `get_last_incoming_messages`, `send_text_message` |
-| 20 | "Reply to *Carlos*: 'Yes, Thursday at 10 works. See you then.' Confirm before sending." | `send_text_message` |
+| 20 | "Reply to *Carlos*: 'Yes, Thursday at 10 works. See you then.' Confirm before sending." | `reply_message` or `send_text_message` |
 | 21 | "Which conversations did I leave hanging this week (they wrote last and I never replied)?" | `get_chats`, `get_chat_history` |
 | 22 | "Write a polite follow-up for *the client who asked for a quote on Monday* and hasn't replied." | `get_chat_history` |
 | 23 | "I need to say no to *Diego's* invitation. Draft a kind message that doesn't close the door." | `get_chat_history` |
@@ -123,7 +123,7 @@ Assistants with web search can combine both:
 - **Say how far back to read:** "last 50 messages", "since Monday". It's faster and more accurate.
 - **Ask for drafts first** ("show me before sending"). Good assistants do it anyway because send tools are marked as destructive.
 - **Use structure:** ask for tables, bullet points or "max 5 lines".
-- **Free plan note (Wapliss):** the AI reads 3 chats (pinned or most recent) and the last 7 days. Pin the chats you care about in WhatsApp so the AI sees them. Pro unlocks all chats, full history and files.
+- **Free plan note (Wapliss):** the AI reads 3 chats that you choose, the last 30 days, 200 times per day, and opens 10 full files per week. Pro unlocks all chats, full history and files.
 
 ## What not to do
 
